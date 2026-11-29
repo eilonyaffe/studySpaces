@@ -4433,6 +4433,13 @@
   {
     "department": "361",
     "degree_level": "1",
+    "course_number": "3901",
+    "year": "2026",
+    "semester": "1"
+  },
+  {
+    "department": "361",
+    "degree_level": "1",
     "course_number": "4013",
     "year": "2026",
     "semester": "1"
@@ -5036,6 +5043,13 @@
     "department": "367",
     "degree_level": "1",
     "course_number": "3073",
+    "year": "2026",
+    "semester": "1"
+  },
+  {
+    "department": "367",
+    "degree_level": "1",
+    "course_number": "3131",
     "year": "2026",
     "semester": "1"
   },
@@ -6415,6 +6429,13 @@
     "department": "473",
     "degree_level": "1",
     "course_number": "1511",
+    "year": "2026",
+    "semester": "1"
+  },
+  {
+    "department": "473",
+    "degree_level": "1",
+    "course_number": "1611",
     "year": "2026",
     "semester": "1"
   },
