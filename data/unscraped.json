@@ -2256,13 +2256,6 @@
   {
     "department": "142",
     "degree_level": "1",
-    "course_number": "191",
-    "year": "2026",
-    "semester": "1"
-  },
-  {
-    "department": "142",
-    "degree_level": "1",
     "course_number": "205",
     "year": "2026",
     "semester": "1"
@@ -5049,13 +5042,6 @@
   {
     "department": "367",
     "degree_level": "1",
-    "course_number": "3131",
-    "year": "2026",
-    "semester": "1"
-  },
-  {
-    "department": "367",
-    "degree_level": "1",
     "course_number": "3431",
     "year": "2026",
     "semester": "1"
@@ -6429,13 +6415,6 @@
     "department": "473",
     "degree_level": "1",
     "course_number": "1511",
-    "year": "2026",
-    "semester": "1"
-  },
-  {
-    "department": "473",
-    "degree_level": "1",
-    "course_number": "1611",
     "year": "2026",
     "semester": "1"
   },
